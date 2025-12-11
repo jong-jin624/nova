@@ -1,7 +1,12 @@
 import logo from './logo.svg';
 import './App.css';
+import FundingList from './fundingpage/FundingList';
+import FundingDemo from './fundingpage/FundingDemo';
 
 function App() {
+  return <FundingList />
+  //return <FundingDemo />
+
   return (
     <div className="App">
       <header className="App-header">
